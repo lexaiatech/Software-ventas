@@ -1,0 +1,131 @@
+export const productosIniciales = [
+  { id: 1, nombre: "Gel Fijador", categoria: "Cabello", precio: 5000, activo: true },
+  { id: 2, nombre: "Máquina X", categoria: "Equipos", precio: 25000, activo: true },
+  { id: 3, nombre: "Peine", categoria: "Accesorios", precio: 1500, activo: true },
+  { id: 4, nombre: "Capa de Corte", categoria: "Accesorios", precio: 3000, activo: true },
+  { id: 5, nombre: "Shampoo Pro", categoria: "Cabello", precio: 8000, activo: true },
+  { id: 6, nombre: "Acondicionador", categoria: "Cabello", precio: 7500, activo: true },
+  { id: 7, nombre: "Tijera Profesional", categoria: "Equipos", precio: 18000, activo: true },
+  { id: 8, nombre: "Navaja Barbera", categoria: "Equipos", precio: 12000, activo: true },
+];
+
+export const clientesIniciales = [
+  {
+    id: 1,
+    nombre: "Barbería Carlos",
+    direccion: "Av. Siempre Viva 123",
+    telefono: "+56 9 1234 5678",
+    zona: "Centro",
+    notas: "Cliente frecuente.",
+    fecha_creacion: "2024-01-10",
+  },
+  {
+    id: 2,
+    nombre: "Barbería Juan",
+    direccion: "Calle Falsa 456",
+    telefono: "+56 9 8765 4321",
+    zona: "Norte",
+    notas: "Prefiere entregas por la mañana.",
+    fecha_creacion: "2024-02-05",
+  },
+  {
+    id: 3,
+    nombre: "Barbería Elite",
+    direccion: "Pasaje Los Pinos 789",
+    telefono: "+56 9 5555 1234",
+    zona: "Sur",
+    notas: "",
+    fecha_creacion: "2024-02-20",
+  },
+  {
+    id: 4,
+    nombre: "Barbería Central",
+    direccion: "Av. Principal 100",
+    telefono: "+56 9 3333 7777",
+    zona: "Centro",
+    notas: "Paga en efectivo.",
+    fecha_creacion: "2024-03-01",
+  },
+  {
+    id: 5,
+    nombre: "Barbería Black",
+    direccion: "Calle Nueva 55",
+    telefono: "+56 9 1111 2222",
+    zona: "Oriente",
+    notas: "",
+    fecha_creacion: "2024-03-15",
+  },
+];
+
+export const pedidosIniciales = [
+  {
+    id: 1,
+    cliente_id: 1,
+    fecha: "2024-04-22",
+    estado: "Pendiente",
+    notas: "Entrega en la tarde",
+    total: 35000,
+    items: [
+      { id: 1, producto_id: 1, cantidad: 2, precio_unitario: 5000, subtotal: 10000 },
+      { id: 2, producto_id: 2, cantidad: 1, precio_unitario: 25000, subtotal: 25000 },
+    ],
+  },
+  {
+    id: 2,
+    cliente_id: 2,
+    fecha: "2024-04-22",
+    estado: "Pendiente",
+    notas: "",
+    total: 7500,
+    items: [
+      { id: 3, producto_id: 3, cantidad: 3, precio_unitario: 1500, subtotal: 4500 },
+      { id: 4, producto_id: 4, cantidad: 1, precio_unitario: 3000, subtotal: 3000 },
+    ],
+  },
+  {
+    id: 3,
+    cliente_id: 3,
+    fecha: "2024-04-21",
+    estado: "Preparado",
+    notas: "",
+    total: 5000,
+    items: [
+      { id: 5, producto_id: 1, cantidad: 1, precio_unitario: 5000, subtotal: 5000 },
+    ],
+  },
+  {
+    id: 4,
+    cliente_id: 1,
+    fecha: "2024-04-20",
+    estado: "Entregado",
+    notas: "",
+    total: 35000,
+    items: [
+      { id: 6, producto_id: 1, cantidad: 2, precio_unitario: 5000, subtotal: 10000 },
+      { id: 7, producto_id: 2, cantidad: 1, precio_unitario: 25000, subtotal: 25000 },
+    ],
+  },
+  {
+    id: 5,
+    cliente_id: 1,
+    fecha: "2024-04-15",
+    estado: "Entregado",
+    notas: "",
+    total: 4500,
+    items: [
+      { id: 8, producto_id: 3, cantidad: 3, precio_unitario: 1500, subtotal: 4500 },
+    ],
+  },
+  {
+    id: 6,
+    cliente_id: 1,
+    fecha: "2024-04-10",
+    estado: "Entregado",
+    notas: "",
+    total: 11000,
+    items: [
+      { id: 9, producto_id: 4, cantidad: 1, precio_unitario: 3000, subtotal: 3000 },
+      { id: 10, producto_id: 1, cantidad: 2, precio_unitario: 5000, subtotal: 10000 },
+    ],
+  },
+];
